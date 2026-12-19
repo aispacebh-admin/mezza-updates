@@ -1,0 +1,13 @@
+{
+ "product": "pos",
+ "v": "4.2.0",
+ "file": "Mezza-Setup-4.2.0.exe",
+ "size": 98971903,
+ "sha256": "5e5272ffc4c61928462eb38f303169f1132f92ece97452302f44aae4a0383c3f",
+ "url": "https://github.com/aispacebh-admin/mezza-updates/releases/download/pos-4.2.0/Mezza-Setup-4.2.0.exe",
+ "enc": false,
+ "encSize": 98971903,
+ "notes": "",
+ "t": 1797680500780,
+ "sig": "A8gMLdLXKMUB2PkMhht2G7PbyVJKCQbPD9SVxMypfrT23NBFuoha5YbEYCQ+/GDpgSsqZaPvO8Url79jwjAPAg=="
+}
